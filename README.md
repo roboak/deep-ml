@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 24 problems · 2 labs · 0 math · 0 intuition
+**27** solved · 24 problems · 2 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -43,6 +43,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Design Your Own Attention Mechanism](https://www.deep-ml.com/labs/10) | medium | 2026-12-06 | [solution](labs/0010-design-your-own-attention-mechanism) |
 | [MLP with Dropout and BatchNorm](https://www.deep-ml.com/labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b) | medium | 2026-12-06 | [solution](labs/3480fd6b-ee7a-4afd-ba4b-5c934aeab10b-mlp-with-dropout-and-batchnorm) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-08 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
 
