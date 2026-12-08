@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 21 problems · 2 labs · 0 math · 0 intuition
+**24** solved · 22 problems · 2 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-10-03 | [solution](problems/0007-matrix-transformation) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-11-19 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [The Pattern Weaver's Code](https://www.deep-ml.com/problems/89) | medium | 2026-11-19 | [solution](problems/0089-the-pattern-weaver-s-code) |
+| [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-08 | [solution](problems/0094-implement-multi-head-attention) |
 
 ## Labs
 
