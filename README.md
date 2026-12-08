@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 22 problems · 2 labs · 0 math · 0 intuition
+**25** solved · 23 problems · 2 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-10-03 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Adam Optimizer](https://www.deep-ml.com/problems/87) | medium | 2026-11-19 | [solution](problems/0087-adam-optimizer) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-20 | [solution](problems/0151-dropout-layer) |
+| [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-08 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-11-20 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
 | [Implement Group Normalization](https://www.deep-ml.com/problems/126) | medium | 2026-11-20 | [solution](problems/0126-implement-group-normalization) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-11-19 | [solution](problems/0107-implement-masked-self-attention) |
