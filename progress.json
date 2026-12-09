@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:28:34.256Z",
+  "generated_at": "2026-12-09T05:12:53.962Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -377,6 +377,19 @@
       "last_pushed_at": "2026-12-08T17:28:33.306Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:17": {
+      "kind": "problem",
+      "id": "17",
+      "title": "K-Means Clustering",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/17",
+      "path": "problems/0017-k-means-clustering",
+      "first_solved_at": "2026-12-09T05:12:53.176Z",
+      "last_pushed_at": "2026-12-09T05:12:53.176Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
