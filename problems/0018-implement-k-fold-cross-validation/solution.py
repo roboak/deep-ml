@@ -23,5 +23,5 @@ def k_fold_cross_validation(n_samples: int, k: int = 5, shuffle: bool = True) ->
     for i in range(k):
         test_indices = folds[i]
         train_indices =  np.concatenate(folds[:i] + folds[i+1:])
-        res.append((train_indices, test_indices))
+        res.append((train_indices.tolist(), test_indices.tolist()))
     return res
