@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:50:05.112Z",
+  "generated_at": "2026-12-09T16:51:29.714Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -436,6 +436,19 @@
       "path": "math/0006-optimization-convexity-and-critical-points",
       "first_solved_at": "2026-12-09T13:50:03.918Z",
       "last_pushed_at": "2026-12-09T13:50:03.918Z"
+    },
+    "problem:154": {
+      "kind": "problem",
+      "id": "154",
+      "title": "ExponentialLR Learning Rate Scheduler",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/154",
+      "path": "problems/0154-exponentiallr-learning-rate-scheduler",
+      "first_solved_at": "2026-12-09T16:51:28.704Z",
+      "last_pushed_at": "2026-12-09T16:51:28.704Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
