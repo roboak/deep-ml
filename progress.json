@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:58:54.468Z",
+  "generated_at": "2026-12-09T13:50:05.112Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -425,6 +425,17 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-09T06:58:53.834Z",
       "last_pushed_at": "2026-12-09T06:58:53.834Z"
+    },
+    "math:6": {
+      "kind": "math",
+      "id": "6",
+      "title": "Optimization: Convexity and Critical Points",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/6",
+      "path": "math/0006-optimization-convexity-and-critical-points",
+      "first_solved_at": "2026-12-09T13:50:03.918Z",
+      "last_pushed_at": "2026-12-09T13:50:03.918Z"
     }
   }
 }
