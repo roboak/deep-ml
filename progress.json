@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:51:29.714Z",
+  "generated_at": "2026-12-10T19:39:21.384Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -449,6 +449,19 @@
       "last_pushed_at": "2026-12-09T16:51:28.704Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:453": {
+      "kind": "problem",
+      "id": "453",
+      "title": "Implement Graph Convolution Network (GCN) Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/453",
+      "path": "problems/0453-implement-graph-convolution-network-gcn-layer",
+      "first_solved_at": "2026-12-10T19:39:20.597Z",
+      "last_pushed_at": "2026-12-10T19:39:20.597Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }

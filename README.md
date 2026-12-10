@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 29 problems · 2 labs · 3 math · 1 intuition
+**36** solved · 30 problems · 2 labs · 3 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-20 | [solution](problems/0151-dropout-layer) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-08 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-11-20 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
+| [Implement Graph Convolution Network (GCN) Layer](https://www.deep-ml.com/problems/453) | medium | 2026-12-10 | [solution](problems/0453-implement-graph-convolution-network-gcn-layer) |
 | [Implement Group Normalization](https://www.deep-ml.com/problems/126) | medium | 2026-11-20 | [solution](problems/0126-implement-group-normalization) |
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-12-09 | [solution](problems/0018-implement-k-fold-cross-validation) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-11-19 | [solution](problems/0107-implement-masked-self-attention) |
