@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:39:21.384Z",
+  "generated_at": "2026-12-11T14:47:38.073Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -462,6 +462,19 @@
       "last_pushed_at": "2026-12-10T19:39:20.597Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:1475": {
+      "kind": "problem",
+      "id": "1475",
+      "title": "GraphSAGE: Mean and Pool Aggregators with Neighbor Sampling",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1475",
+      "path": "problems/1475-graphsage-mean-and-pool-aggregators-with-neighbor-sampling",
+      "first_solved_at": "2026-12-11T14:47:37.249Z",
+      "last_pushed_at": "2026-12-11T14:47:37.249Z",
+      "language": "python",
+      "lines": 70
     }
   }
 }

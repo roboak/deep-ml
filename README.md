@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 30 problems · 2 labs · 3 math · 1 intuition
+**37** solved · 31 problems · 2 labs · 3 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-10-03 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Adam Optimizer](https://www.deep-ml.com/problems/87) | medium | 2026-11-19 | [solution](problems/0087-adam-optimizer) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-20 | [solution](problems/0151-dropout-layer) |
+| [GraphSAGE: Mean and Pool Aggregators with Neighbor Sampling](https://www.deep-ml.com/problems/1475) | medium | 2026-12-11 | [solution](problems/1475-graphsage-mean-and-pool-aggregators-with-neighbor-sampling) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-08 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-11-20 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
 | [Implement Graph Convolution Network (GCN) Layer](https://www.deep-ml.com/problems/453) | medium | 2026-12-10 | [solution](problems/0453-implement-graph-convolution-network-gcn-layer) |
